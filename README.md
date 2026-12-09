@@ -16,10 +16,10 @@
 
 ### 📌 Избранные проекты
 * **[DSB12_Food_nutrition](https://github.com)** — сквозной ML-проект: очистка данных, EDA, обучение моделей классификации и интерпретация важности признаков (Feature Importance).
-* **[DSB11_ML_Advanced](https://github.com)** — ансамблевые методы (Random Forest, Gradient Boosting), инженерия и отбор признаков (Feature Engineering / Selection), тюнинг гиперпараметров.
+* **[DSB11_ML_Advanced](https://github.com)** — ансамблевые методы (Random Forest, Gradient Boosting), инженерия и отбор признаков (Feature Engineering / Selection), подбор гиперпараметров.
 * **[ML4_Classification_problems](https://github.com)** — работа с несбалансированными классами (SMOTE), оценка моделей по метрикам ROC-AUC, Precision, Recall, F1-score.
 * **[ML3_Validation](https://github.com)** — предотвращение переобучения, стратифицированная кросс-валидация (Stratified K-Fold), анализ кривых обучения.
-* **[DSB9_Pandas_SQL_Data_Visual](https://github.com)** — извлечение данных через сложные SQL-запросы (JOIN, оконные функции), агрегация в Pandas и визуализация инсайтов.
+* **[DSB9_Pandas_SQL_Data_Visual](https://github.com)** — извлечение данных из базы (SQL), их обработка в Pandas и построение наглядных графиков и дашбордов для поиска закономерностей.
 
 ---
 
