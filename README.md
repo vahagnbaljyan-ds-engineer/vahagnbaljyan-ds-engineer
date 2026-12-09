@@ -15,11 +15,12 @@
 ---
 
 ### 📌 Избранные проекты
-* **[DSB12_Food_nutrition](https://github.com)** — сквозной ML-проект: очистка данных, EDA, обучение моделей классификации и интерпретация важности признаков (Feature Importance).
-* **[DSB11_ML_Advanced](https://github.com)** — ансамблевые методы (Random Forest, Gradient Boosting), инженерия и отбор признаков (Feature Engineering / Selection), подбор гиперпараметров.
-* **[ML4_Classification_problems](https://github.com)** — работа с несбалансированными классами (SMOTE), оценка моделей по метрикам ROC-AUC, Precision, Recall, F1-score.
-* **[ML3_Validation](https://github.com)** — предотвращение переобучения, стратифицированная кросс-валидация (Stratified K-Fold), анализ кривых обучения.
-* **[DSB9_Pandas_SQL_Data_Visual](https://github.com)** — извлечение данных из базы (SQL), их обработка в Pandas и построение наглядных графиков и дашбордов для поиска закономерностей.
+* **[DSB12_Food_nutrition](https://github.com/vahagnbaljyan-ds-engineer/DSB12_Food_nutrition)** — сквозной ML-проект: очистка данных, EDA, обучение моделей классификации и интерпретация важности признаков (Feature Importance).
+* **[DSB11_ML_Advanced](https://github.com/vahagnbaljyan-ds-engineer/DSB11_ML_Advanced)** — ансамблевые методы (Random Forest, Gradient Boosting), инженерия и отбор признаков (Feature Engineering / Selection), подбор гиперпараметров.
+* **[DSB4_Package_management](https://github.com/vahagnbaljyan-ds-engineer/DSB4_Package_management)** — работа с экосистемой Python: настройка виртуальных окружений (venv, conda) и управление зависимостями проекта.
+* **[DSB3_OOP_skills](https://github.com/vahagnbaljyan-ds-engineer/DSB3_OOP_skills)** — применение принципов ООП на Python (классы, наследование, инкапсуляция, полиморфизм), логирование и структурирование кода.
+* **[DSB9_Pandas_SQL_Data_Visual](https://github.com/vahagnbaljyan-ds-engineer/DSB9_Pandas_SQL_Data_Visual)** — извлечение данных из базы (SQL), их обработка в Pandas и построение наглядных графиков и дашбордов для поиска закономерностей.
+
 
 ---
 
